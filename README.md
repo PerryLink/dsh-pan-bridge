@@ -1,5 +1,9 @@
 # dsh-pan-bridge
 
+[![npm version](https://img.shields.io/npm/v/dsh-pan-bridge?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-pan-bridge)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-pan-bridge?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-pan-bridge?ref=badge)
+
 简体中文 | [English](README-en.md)
 
 **面向 DeepSeek Harness 的百度网盘 / 夸克网盘 / 123 云盘跨平台薄封装插件：按需单文件拉取缓存、硬性 `<= 50 MB` 体积闸门、`dsh-keyseam` 零明文凭据引用及默认 Dry-Run + 显式审批归档上传。**
@@ -33,6 +37,11 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-pan-bridge'
 > 在我的夸克网盘索引里搜索文件名包含“季度报告”且小于 20 MB 的文件，把最新一份按需拉取到本地缓存目录。
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-pan-bridge`。
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -74,7 +83,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-pan-bridge'
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
-- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`cordis ^4.0.0`
+- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
 
