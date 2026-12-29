@@ -1,6 +1,6 @@
 {
   "name": "dsh-pan-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Cross-platform thin facade for Baidu/Quark/123Pan with 50MB on-demand pull gate and approval-guarded uploads for DSH",
   "license": "Apache-2.0",
   "author": "PerryLink",
@@ -73,5 +73,13 @@
     "@deepseek-ai/dsh-tools": "0.4.0-alpha.1",
     "@types/node": "^24.0.0",
     "typescript": "^5.8.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/dsh-pan-bridge.git"
+  },
+  "homepage": "https://github.com/PerryLink/dsh-pan-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/PerryLink/dsh-pan-bridge/issues"
   }
 }
