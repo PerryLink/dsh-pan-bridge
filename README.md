@@ -9,7 +9,7 @@
 **面向 DeepSeek Harness 的百度网盘 / 夸克网盘 / 123 云盘跨平台薄封装插件：按需单文件拉取缓存、硬性 `<= 50 MB` 体积闸门、`dsh-keyseam` 零明文凭据引用及默认 Dry-Run + 显式审批归档上传。**
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · Zero native deps
+DSH `>=0.4.0-rc.1 <0.5.0-0`（兼容 `0.4.1-alpha.1` PTC 默认模式） · Node `^24.22.3 || >=26.13.1` · Apache-2.0 · Zero native deps
 <!-- /automd:compat -->
 
 > **双轴隐私边界**：轴1 执行隔离：`Controlled Local Index + Keyseam Ref`（列表检索、50 MB 体积闸门与 SHA-256 本地缓存均在本机受控执行，外部凭据严格托管于 `dsh-keyseam`）；轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（文件目录元数据与上传预览摘要会进入宿主 LLM 上下文，取决于宿主机模型端点）。
@@ -81,8 +81,8 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-pan-bridge'
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25 || >=26.13.1`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`（兼容 `0.4.1-alpha.1` PTC 默认模式）
+- **Node.js**：`^24.22.3 || >=26.13.1`
 - **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ

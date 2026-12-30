@@ -34,6 +34,7 @@ export function createPanBridgeTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return boundedJson(listPanFiles({ ...args, prefixPath: args.prefixPath ?? '/', limit: args.limit ?? 50 }))
     },
@@ -53,6 +54,7 @@ export function createPanBridgeTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return boundedJson(searchPanFiles({ ...args, limit: args.limit ?? 30 }))
     },
@@ -94,6 +96,7 @@ export function createPanBridgeTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: (args) => args.dryRun !== false,
     async execute(args) {
       return boundedJson(archiveUploadGuarded({ ...args, dryRun: args.dryRun ?? true, confirmApproval: args.confirmApproval ?? false }))
     },
