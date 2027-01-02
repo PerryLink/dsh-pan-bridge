@@ -1,6 +1,6 @@
 {
   "name": "dsh-pan-bridge",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Cross-platform thin facade for Baidu/Quark/123Pan with 50MB on-demand pull gate and approval-guarded uploads for DSH",
   "license": "Apache-2.0",
   "author": "PerryLink",

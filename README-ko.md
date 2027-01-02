@@ -4,7 +4,7 @@
 
 **DSH 0.4.x용 Baidu/Quark/123Pan 통합 경량 브리지 및 50 MB 다운로드 게이트 플러그인**
 
-DSH 0.4.x · v0.1.2 · Controlled Local Index + Keyseam Ref · 제로 설정
+DSH 0.4.x · v0.1.3 · Controlled Local Index + Keyseam Ref · 제로 설정
 
 [简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · **한국어** · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 

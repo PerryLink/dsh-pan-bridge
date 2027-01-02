@@ -4,7 +4,7 @@
 
 **Ponte leve multiplataforma para Baidu Pan, Quark Pan e 123Pan com trava de 50 MB e uploads aprovados para DSH 0.4.x**
 
-DSH 0.4.x · v0.1.2 · Controlled Local Index + Keyseam Ref · Zero Configuração
+DSH 0.4.x · v0.1.3 · Controlled Local Index + Keyseam Ref · Zero Configuração
 
 [简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · **Português** · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 

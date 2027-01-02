@@ -4,7 +4,7 @@
 
 **Кроссплатформенный мост для Baidu Pan, Quark Pan и 123Pan с лимитом 50 МБ и подтверждением загрузок для DSH 0.4.x**
 
-DSH 0.4.x · v0.1.2 · Controlled Local Index + Keyseam Ref · Без настройки
+DSH 0.4.x · v0.1.3 · Controlled Local Index + Keyseam Ref · Без настройки
 
 [简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · **Русский**
 

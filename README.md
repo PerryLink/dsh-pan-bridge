@@ -4,7 +4,7 @@
 
 **面向 DSH 0.4.x 的百度网盘 / 夸克网盘 / 123 云盘跨平台薄封装与 50 MB 拉取闸门插件**
 
-DSH 0.4.x · v0.1.2 · Controlled Local Index + Keyseam Ref · 零配置
+DSH 0.4.x · v0.1.3 · Controlled Local Index + Keyseam Ref · 零配置
 
 **简体中文** · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
