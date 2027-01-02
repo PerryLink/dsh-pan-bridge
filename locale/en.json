@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Multi-Pan Thin Bridge",
+    "description": "Cross-platform thin facade for Baidu Pan, Quark Pan, and 123Pan with a 50 MB on-demand pull gate, SHA-256 local cache, and approval-guarded uploads.",
+    "detail": "docs/MARKET-en.md"
+  }
+}
